@@ -12,8 +12,12 @@ https://www.youtube.com/watch?v=JD1zS7u4KEI
 
 ## new Pattern Invented
 
-
 <img width="1917" height="1077" alt="newPatternInvented" src="https://github.com/user-attachments/assets/daca2544-d0f8-4254-b014-373df0a060d7" />
+
+
+## Added a bat symbol
+
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/a1113956-391a-4f63-9e1a-40008fd4371d" />
 
 
 

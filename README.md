@@ -5,6 +5,11 @@ https://www.youtube.com/watch?v=JD1zS7u4KEI
 
 [![View My Portfolio](https://img.shields.io/badge/🚀%20View%20My%20Portfolio-Forkfolio-black?style=for-the-badge)](https://prakhr.forkfolio.dev/)
 
+## Added a bat symbol
+
+<img width="1917" height="1077" alt="batSymbol" src="https://github.com/user-attachments/assets/a1113956-391a-4f63-9e1a-40008fd4371d" />
+
+
 ## Kagami Taiga's Golden Gate
 
 <img width="1917" height="1077" alt="KagamisGate" src="https://github.com/user-attachments/assets/240b9edb-5abd-4b7a-b38b-b8d521519083" />
@@ -15,9 +20,6 @@ https://www.youtube.com/watch?v=JD1zS7u4KEI
 <img width="1917" height="1077" alt="newPatternInvented" src="https://github.com/user-attachments/assets/daca2544-d0f8-4254-b014-373df0a060d7" />
 
 
-## Added a bat symbol
-
-<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/a1113956-391a-4f63-9e1a-40008fd4371d" />
 
 
 

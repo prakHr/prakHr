@@ -10,6 +10,12 @@ https://www.youtube.com/watch?v=JD1zS7u4KEI
 <img width="1917" height="1077" alt="KagamisGate" src="https://github.com/user-attachments/assets/240b9edb-5abd-4b7a-b38b-b8d521519083" />
 
 
+## new Pattern Invented
+
+
+<img width="1917" height="1077" alt="newPatternInvented" src="https://github.com/user-attachments/assets/daca2544-d0f8-4254-b014-373df0a060d7" />
+
+
 
 <p align="center" style='margin: 16px 4px 8px;'>
     <img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/f59546ac-359e-4e72-9210-735b0aeda045" />

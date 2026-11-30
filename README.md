@@ -1,6 +1,11 @@
 Stephen(Prakhar) & Ayesha(Kaira) - Crazy In Love
 https://www.youtube.com/watch?v=JD1zS7u4KEI
 
+## Now new code is there
+
+<img width="1662" height="717" alt="image" src="https://github.com/user-attachments/assets/0782c188-e464-4554-9bc9-e311652c57a3" />
+
+
 ## 🌐 My awesomest alternate Portfolio version
 
 [![View My Portfolio](https://img.shields.io/badge/🚀%20View%20My%20Portfolio-Forkfolio-black?style=for-the-badge)](https://prakhr.forkfolio.dev/)
